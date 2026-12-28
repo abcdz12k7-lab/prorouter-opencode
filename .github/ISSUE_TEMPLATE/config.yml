@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/abcdz12k7-lab/prorouter-opencode/security/advisories/new
+    about: Please report vulnerabilities privately.
+  - name: ProRouter support
+    url: https://www.prorouter.in/contact
+    about: Account, billing, and API service questions.

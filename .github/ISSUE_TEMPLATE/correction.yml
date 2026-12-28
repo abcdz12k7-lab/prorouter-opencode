@@ -1,0 +1,35 @@
+name: Correction or suggestion
+description: Report outdated information, a broken link, or suggest an improvement.
+title: "[Correction]: "
+labels: ["correction"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What needs to change?
+      description: Tell us what is wrong or missing, and link the official source that supports the change.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source URL
+      placeholder: "https://..."
+    validations:
+      required: true
+  - type: input
+    id: verified
+    attributes:
+      label: Date you verified the source
+      placeholder: "YYYY-MM-DD"
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Confirmations
+      options:
+        - label: I am not including confidential or personal information.
+          required: true
+        - label: I am not asking for an unrelated link, promotion, or backlink.
+          required: true
