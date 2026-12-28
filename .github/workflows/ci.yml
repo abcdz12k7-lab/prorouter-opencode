@@ -21,6 +21,8 @@ jobs:
         run: python -m json.tool configs/opencode.json > /dev/null && python -m json.tool configs/opencode.example.json > /dev/null
       - name: Shell syntax
         run: bash -n scripts/setup.sh
+      - name: Install test dependencies
+        run: pip install pytest
       - name: Run tests
         run: python -m pytest -q
 
@@ -40,5 +42,7 @@ jobs:
       - name: Setup script dry run
         shell: pwsh
         run: .\scripts\setup.ps1 -DryRun
+      - name: Install test dependencies
+        run: pip install pytest
       - name: Run tests
         run: python -m pytest -q
